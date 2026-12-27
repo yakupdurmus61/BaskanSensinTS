@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 31_Basin_RakipHocaGondermesi
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 5
+  sahaKosulu: 0
+  karakterAdi: Muhabir
+  karakterGorseli: {fileID: 21300000, guid: ba7506b199c60e44c8f3106cbd990ad0, type: 3}
+  soruMetni: "BASIN TOPLANTISI: Rakip teknik direkt\xF6r az \xF6nce Trabzonspor'un oyununu k\xFC\xE7\xFCmseyen s\xF6zler sarf etti. Canl\u0131 yay\u0131nda cevab\u0131n\u0131z ne olacak?"
+  solCevap: "Muhatap alm\u0131yoruz, i\u015Fimize bakar\u0131z"
+  sagCevap: "Haddini bilsin, Trabzon'a sayg\u0131 duy!"
+  solTaraftar: -6
+  solKasa: 0
+  solMoral: 0
+  solYonetim: 8
+  solKadroGucu: 0
+  sagTaraftar: 10
+  sagKasa: 0
+  sagMoral: 8
+  sagYonetim: -6
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

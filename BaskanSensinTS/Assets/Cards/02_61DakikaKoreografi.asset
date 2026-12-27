@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 02_61DakikaKoreografi
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  karakterAdi: "Trib\xFCn Lideri"
+  karakterGorseli: {fileID: 0}
+  soruMetni: "Ba\u015Fkan\u0131m, derbide 61. dakikada t\xFCm Papara Park'\u0131 kaplayacak dev bordo-mavi koreografi i\xE7in kul\xFCpten destek istiyoruz."
+  solCevap: Ceza riski var, olmaz
+  sagCevap: 61. dakika bizimdir!
+  solTaraftar: -15
+  solKasa: 10
+  solMoral: -5
+  solYonetim: 15
+  sagTaraftar: 20
+  sagKasa: -10
+  sagMoral: 15
+  sagYonetim: -15

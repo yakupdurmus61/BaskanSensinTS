@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 09_Normal_TesisVeSaglikEkibi
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 0
+  sahaKosulu: 0
+  karakterAdi: "Kul\xFCp Doktoru"
+  karakterGorseli: {fileID: 21300000, guid: da40c287f5a22154daef817382e2c21e, type: 3}
+  soruMetni: "Sakatl\u0131klar\u0131 azaltmak i\xE7in tesislerdeki rehabilitasyon ve analiz merkezini yenilemek istiyoruz. B\xFCt\xE7e ay\u0131r\u0131r m\u0131s\u0131n\u0131z?"
+  solCevap: Mevcut imkanlarla devam
+  sagCevap: Tesisleri yenileyelim
+  solTaraftar: -6
+  solKasa: 10
+  solMoral: -8
+  solYonetim: 6
+  solKadroGucu: 0
+  sagTaraftar: 6
+  sagKasa: -10
+  sagMoral: 10
+  sagYonetim: 8
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

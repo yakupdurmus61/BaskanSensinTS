@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 29_Zincir_TribunAtmosferBonusu
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 4
+  sahaKosulu: 0
+  karakterAdi: "Trib\xFCn Lideri"
+  karakterGorseli: {fileID: 21300000, guid: e817629f5f95cc946b7be0a8e3dff67c, type: 3}
+  soruMetni: "H\u0130KAYE DEVAMI: 6 hafta \xF6nceki 61. dakika deste\u011Finle trib\xFCnler tek yumruk oldu! Yeni besteler ve dev bayraklarla tak\u0131ma \xF6zel motivasyon gecesi yapal\u0131m m\u0131?"
+  solCevap: "Sadece antrenmana odaklanal\u0131m"
+  sagCevap: "Papara Park'\u0131 inletelim! (+1 G\xFC\xE7)"
+  solTaraftar: -6
+  solKasa: 6
+  solMoral: 6
+  solYonetim: 8
+  solKadroGucu: 0
+  sagTaraftar: 12
+  sagKasa: -6
+  sagMoral: 12
+  sagYonetim: -6
+  sagKadroGucu: 1
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

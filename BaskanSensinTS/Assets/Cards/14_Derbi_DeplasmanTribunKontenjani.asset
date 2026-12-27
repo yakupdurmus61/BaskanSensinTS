@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 14_Derbi_DeplasmanTribunKontenjani
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 1
+  sahaKosulu: 2
+  karakterAdi: Taraftar Temsilcisi
+  karakterGorseli: {fileID: 21300000, guid: e817629f5f95cc946b7be0a8e3dff67c, type: 3}
+  soruMetni: "Derbi deplasman\u0131 \xF6ncesi bilet ve trib\xFCn kontenjan\u0131 krizi \xE7\u0131kt\u0131! Kul\xFCp olarak taraftar\u0131m\u0131z\u0131n deplasman ula\u015F\u0131m ve bilet masraflar\u0131n\u0131 \xFCstlenelim mi?"
+  solCevap: "B\xFCt\xE7emiz buna uygun de\u011Fil"
+  sagCevap: "Taraftar\u0131m\u0131z\u0131 yaln\u0131z b\u0131rakmay\u0131z!"
+  solTaraftar: -10
+  solKasa: 8
+  solMoral: -6
+  solYonetim: 8
+  solKadroGucu: 0
+  sagTaraftar: 12
+  sagKasa: -10
+  sagMoral: 8
+  sagYonetim: -6
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

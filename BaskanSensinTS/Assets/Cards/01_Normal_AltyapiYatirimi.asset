@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 01_Normal_AltyapiYatirimi
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 0
+  sahaKosulu: 0
+  karakterAdi: "Altyap\u0131 Koordinat\xF6r\xFC"
+  karakterGorseli: {fileID: 21300000, guid: 3b612de18da8abe4485008fd162b2072, type: 3}
+  soruMetni: "\xD6zkan S\xFCmer Futbol Akademisi'nden 3 gen\xE7 yetenek A Tak\u0131m i\xE7in haz\u0131r. Yeni transfer yerine gen\xE7lere forma verelim mi?"
+  solCevap: "Tecr\xFCbeli isim alal\u0131m"
+  sagCevap: "Gen\xE7lere \u015Fans ver!"
+  solTaraftar: -6
+  solKasa: -10
+  solMoral: 6
+  solYonetim: 8
+  solKadroGucu: 0
+  sagTaraftar: 10
+  sagKasa: 8
+  sagMoral: 8
+  sagYonetim: -6
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 11400000, guid: b5f821a4baf14f649bd496e58c6fd783, type: 2}
+  sagGecikmeHafta: 5
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

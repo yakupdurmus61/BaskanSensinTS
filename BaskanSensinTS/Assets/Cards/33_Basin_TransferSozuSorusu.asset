@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 33_Basin_TransferSozuSorusu
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 5
+  sahaKosulu: 0
+  karakterAdi: Muhabir
+  karakterGorseli: {fileID: 21300000, guid: ba7506b199c60e44c8f3106cbd990ad0, type: 3}
+  soruMetni: "BASIN TOPLANTISI: Taraftarlar canl\u0131 yay\u0131nda yeni y\u0131ld\u0131z transferi bekliyor. Kameralar \xF6n\xFCnde taraftara b\xFCy\xFCk bir transfer s\xF6z\xFC verecek misiniz?"
+  solCevap: "B\xFCt\xE7emize g\xF6re ak\u0131ll\u0131 hareket ederiz"
+  sagCevap: "Taraftar haz\u0131r olsun, bomba geliyor!"
+  solTaraftar: -8
+  solKasa: 8
+  solMoral: 0
+  solYonetim: 8
+  solKadroGucu: 0
+  sagTaraftar: 12
+  sagKasa: -8
+  sagMoral: 6
+  sagYonetim: -6
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

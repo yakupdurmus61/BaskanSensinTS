@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 05_StadyumSponsoru
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  karakterAdi: "Mali \u0130\u015Fler Sorumlusu"
+  karakterGorseli: {fileID: 0}
+  soruMetni: "Global bir marka y\xFCksek bedelli sponsorluk teklif etti, ancak reklam panolar\u0131nda bordo-mavi yerine kendi rengini \xF6ne \xE7\u0131karmak istiyor."
+  solCevap: Bordo-Maviye dokunulmaz!
+  sagCevap: "Anla\u015Fmay\u0131 imzala"
+  solTaraftar: 15
+  solKasa: -10
+  solMoral: 5
+  solYonetim: -10
+  sagTaraftar: -20
+  sagKasa: 25
+  sagMoral: -5
+  sagYonetim: 15

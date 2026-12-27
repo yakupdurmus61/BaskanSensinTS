@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 25_Transfer_KiralikKanat
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 3
+  sahaKosulu: 0
+  karakterAdi: "Sportif Direkt\xF6r"
+  karakterGorseli: {fileID: 21300000, guid: aecbc22b176fc9d4299869b89f735dfa, type: 3}
+  soruMetni: "TRANSFER TEKL\u0130F\u0130: Premier Lig'den h\u0131zl\u0131 bir kanat oyuncusu uygun maliyetle kiralanabilir. Kadro G\xFCc\xFC +2 artar, taraftar heyecanlan\u0131r."
+  solCevap: "Kiral\u0131k oyuncuya gerek yok"
+  sagCevap: "Kiral\u0131k anla\u015Fmay\u0131 yap (+2 G\xFC\xE7)"
+  solTaraftar: 0
+  solKasa: 6
+  solMoral: 0
+  solYonetim: 6
+  solKadroGucu: 0
+  sagTaraftar: 6
+  sagKasa: -6
+  sagMoral: 6
+  sagYonetim: 0
+  sagKadroGucu: 2
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

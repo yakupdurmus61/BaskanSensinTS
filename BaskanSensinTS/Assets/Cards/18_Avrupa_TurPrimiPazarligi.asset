@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 18_Avrupa_TurPrimiPazarligi
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 2
+  sahaKosulu: 0
+  karakterAdi: "Tak\u0131m Kaptan\u0131"
+  karakterGorseli: {fileID: 21300000, guid: 3b612de18da8abe4485008fd162b2072, type: 3}
+  soruMetni: "Avrupa gecesi \xF6ncesi t\xFCm tak\u0131m ekstra motive. Bu ma\xE7\u0131 kazan\u0131rsak Euro \xFCzerinden \xF6zel Avrupa galibiyet primi verecek misiniz?"
+  solCevap: "UEFA \xF6d\xFCl\xFC zaten yeter"
+  sagCevap: "Avrupa galibiyet primi s\xF6z!"
+  solTaraftar: -6
+  solKasa: 10
+  solMoral: -10
+  solYonetim: 8
+  solKadroGucu: 0
+  sagTaraftar: 8
+  sagKasa: -12
+  sagMoral: 12
+  sagYonetim: -6
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

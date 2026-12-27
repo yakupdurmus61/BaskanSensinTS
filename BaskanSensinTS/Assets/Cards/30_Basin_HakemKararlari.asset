@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 30_Basin_HakemKararlari
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 5
+  sahaKosulu: 0
+  karakterAdi: Muhabir
+  karakterGorseli: {fileID: 21300000, guid: ba7506b199c60e44c8f3106cbd990ad0, type: 3}
+  soruMetni: "BASIN TOPLANTISI: Say\u0131n Ba\u015Fkan, ma\xE7taki tart\u0131\u015Fmal\u0131 hakem kararlar\u0131 sosyal medyay\u0131 aya\u011Fa kald\u0131rd\u0131. Mikrofonlara sert bir a\xE7\u0131klama yapacak m\u0131s\u0131n\u0131z?"
+  solCevap: "Sahada konu\u015Furuz, sakin olal\u0131m"
+  sagCevap: "Bu adaletsizli\u011Fe susmay\u0131z!"
+  solTaraftar: -8
+  solKasa: 6
+  solMoral: 0
+  solYonetim: 8
+  solKadroGucu: 0
+  sagTaraftar: 12
+  sagKasa: -6
+  sagMoral: 6
+  sagYonetim: -8
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

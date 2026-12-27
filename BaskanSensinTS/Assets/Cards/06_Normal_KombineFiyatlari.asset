@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 06_Normal_KombineFiyatlari
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 0
+  sahaKosulu: 1
+  karakterAdi: "Pazarlama M\xFCd\xFCr\xFC"
+  karakterGorseli: {fileID: 21300000, guid: dfa2d281e6799fa429aa0295024761bc, type: 3}
+  soruMetni: "Papara Park i\xE7 saha bilet ve trib\xFCn fiyatlar\u0131nda art\u0131\u015F yaparsak kasaya ciddi nakit girecek, ancak taraftardan sert tepki gelebilir."
+  solCevap: "Halk\u0131n tak\u0131m\u0131y\u0131z, sabit kals\u0131n"
+  sagCevap: "Geliri art\u0131rmal\u0131y\u0131z"
+  solTaraftar: 10
+  solKasa: -10
+  solMoral: 6
+  solYonetim: -6
+  solKadroGucu: 0
+  sagTaraftar: -10
+  sagKasa: 12
+  sagMoral: -6
+  sagYonetim: 10
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

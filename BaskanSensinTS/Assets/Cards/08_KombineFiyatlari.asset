@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 08_KombineFiyatlari
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  karakterAdi: "Pazarlama M\xFCd\xFCr\xFC"
+  karakterGorseli: {fileID: 0}
+  soruMetni: "Yeni sezon kombine biletlerine zam yaparsak kasaya ciddi gelir girecek ama trib\xFCnlerden tepki gelebilir."
+  solCevap: "Fiyatlar sabit kals\u0131n"
+  sagCevap: "Geliri art\u0131rmal\u0131y\u0131z"
+  solTaraftar: 15
+  solKasa: -15
+  solMoral: 5
+  solYonetim: -10
+  sagTaraftar: -15
+  sagKasa: 20
+  sagMoral: -5
+  sagYonetim: 15

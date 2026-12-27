@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 19_Avrupa_LigOncesiRotasyon
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 2
+  sahaKosulu: 0
+  karakterAdi: "Sportif Direkt\xF6r"
+  karakterGorseli: {fileID: 21300000, guid: f4f24c1a94886fc4a90365950351c05b, type: 3}
+  soruMetni: "Avrupa ma\xE7\u0131 temposu tak\u0131m\u0131 \xE7ok yoruyor. Hafta sonu lig ma\xE7\u0131n\u0131 d\xFC\u015F\xFCn\xFCp rotasyon mu yapal\u0131m, yoksa Avrupa'da tam kadro mu \xE7\u0131kal\u0131m?"
+  solCevap: Rotasyon yap, ligi koru
+  sagCevap: "Avrupa'da tam kadro h\xFCcum!"
+  solTaraftar: -10
+  solKasa: 6
+  solMoral: 8
+  solYonetim: 8
+  solKadroGucu: 0
+  sagTaraftar: 10
+  sagKasa: 8
+  sagMoral: -8
+  sagYonetim: -6
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0

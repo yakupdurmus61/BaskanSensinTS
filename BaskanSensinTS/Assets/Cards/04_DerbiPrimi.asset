@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 04_DerbiPrimi
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  karakterAdi: "Tak\u0131m Kaptan\u0131"
+  karakterGorseli: {fileID: 0}
+  soruMetni: "Ba\u015Fkan\u0131m, hafta sonu kritik \u0130stanbul deplasman\u0131 var. Soyunma odas\u0131 kenetlendi ama galibiyet i\xE7in \xF6zel derbi primi bekliyor."
+  solCevap: "Bu forma i\xE7in oynay\u0131n"
+  sagCevap: "\xC7ift prim benden!"
+  solTaraftar: 5
+  solKasa: 10
+  solMoral: -15
+  solYonetim: 10
+  sagTaraftar: 10
+  sagKasa: -15
+  sagMoral: 20
+  sagYonetim: -10

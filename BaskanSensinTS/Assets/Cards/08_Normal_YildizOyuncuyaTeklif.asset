@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2da9ab4e269350446bf650fbbb2e7445, type: 3}
+  m_Name: 08_Normal_YildizOyuncuyaTeklif
+  m_EditorClassIdentifier: Assembly-CSharp::KartVerisi
+  kartTuru: 0
+  sahaKosulu: 0
+  karakterAdi: Menajer
+  karakterGorseli: {fileID: 21300000, guid: aecbc22b176fc9d4299869b89f735dfa, type: 3}
+  soruMetni: "Altyap\u0131dan yeti\u015Fen parlayan y\u0131ld\u0131z\u0131m\u0131za y\xFCksek bir bonservis teklifi geldi! Satarsak kul\xFCb\xFCn bor\xE7 y\xFCk\xFC b\xFCy\xFCk \xF6l\xE7\xFCde hafifler."
+  solCevap: "Satm\u0131yoruz, o bizim evlad\u0131m\u0131z"
+  sagCevap: Teklifi kabul et
+  solTaraftar: 12
+  solKasa: -10
+  solMoral: 8
+  solYonetim: -8
+  solKadroGucu: 0
+  sagTaraftar: -12
+  sagKasa: 12
+  sagMoral: -8
+  sagYonetim: 10
+  sagKadroGucu: 0
+  sagSonrakiKart: {fileID: 0}
+  sagGecikmeHafta: 0
+  solSonrakiKart: {fileID: 0}
+  solGecikmeHafta: 0
